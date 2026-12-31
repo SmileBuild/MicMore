@@ -48,7 +48,8 @@
         "sha256": "9dc6e72aa8bc6f5966cf2857a0ce3a425b1d72e91500e147d66329f407c017a1"
       },
       "tokens.txt": {
-        "size": 939815
+        "size": 939815,
+        "sha256": "2db4bb25d046e8849e336c9465e248e1694914d996c58c71bdeca18cfb722992"
       }
     }
   },
@@ -74,7 +75,8 @@
         "sha256": "90bc03034ae1bef9575f8cc798cd1519c8be8aa9e8b458a033e32017ff4d584c"
       },
       "tokens.txt": {
-        "size": 75354
+        "size": 75354,
+        "sha256": "6c0e3b35cece259829e6cb5b8d90d13db88f61ea3a2953d11898e4b2bfd7a2e2"
       }
     }
   },
@@ -115,7 +117,8 @@
         "sha256": "2aff28bba6a03d8dcf5c9feac45462629bae37317442299f28115ad09da773f6"
       },
       "tokens.txt": {
-        "size": 436688
+        "size": 436688,
+        "sha256": "1165c2aeb9f72f457a83be2d459a09054f27490acd9b41bd43794dfd25e296ea"
       }
     }
   },
@@ -145,7 +148,8 @@
         "sha256": "b840ce7196ae4a14d05ae84bbf56082b6b61ccec5610fda907dddbcea37354ff"
       },
       "tokens.txt": {
-        "size": 79172
+        "size": 79172,
+        "sha256": "1bc613de2112d257e61a349c3e72d1b1a9cf19c33d3ca954197ad2171e5ea07b"
       }
     },
     "approxMB": 1235
@@ -171,7 +175,8 @@
         "sha256": "8af72da192fc2c8567c328d4f8059bdf47f182a0369077893c295ef39740c637"
       },
       "tokens.txt": {
-        "size": 90630
+        "size": 90630,
+        "sha256": "7d99997ef207ff14c2cfe825f2aa037528ea250113cc3c6392bfe49326884ba6"
       }
     },
     "approxMB": 1033
@@ -230,7 +235,8 @@
         "sha256": "20accd02388482eb3a46bd615631adfdc85e1eb2c7db9ea3f02a40ffe6b81547"
       },
       "turbo-tokens.txt": {
-        "size": 816730
+        "size": 816730,
+        "sha256": "b34b360dbb493e781e479794586d661700670d65564001f23024971d1f2fa126"
       }
     },
     "approxMB": 1037

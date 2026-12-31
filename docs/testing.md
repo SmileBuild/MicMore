@@ -40,6 +40,12 @@ npm.cmd run checksums
 
 输出目录为 `release/`。请单独检查两份 EXE 的数字签名状态、SHA-256 及 `latest.yml` 中的安装版文件名、字节数和 SHA-512。发布资产只选安装版、便携版、`SHA256SUMS.txt`、`latest.yml` 和安装版的 `.blockmap`。调试清单、打包中间文件和本地测试目录不要上传。
 
+### GitHub Actions
+
+- [CI](../.github/workflows/ci.yml) 在 Windows 和 Linux 上从干净检出开始，Windows 还会运行专用 WPF 输入测试。
+- [Windows release candidate](../.github/workflows/release.yml) 接受版本标签，手动生成候选文件供下载。该任务没有发布权限。
+- [Verify Windows downloads](../.github/workflows/verify-assets.yml) 在一次性 Windows 机器上重新下载发行文件，核对两个可执行文件的哈希，再执行安装、启动和卸载。输入版本标签与构建时记录的两份 SHA-256。任务使用只读权限，需要该版本已经发布才能读取附件。
+
 ## 可选的真实权重测试
 
 通过应用下载 SenseVoice Small 和 Qwen3.5 0.8B Q4_K_M 后退出应用。以下例子在带有普通话 SAPI 音色的 Windows 上生成一段非个人的语音，样本、模型、缓存不会提交到 Git。脚本在目的文件存在时会停下，请另选文件名或复用现有测试样本。

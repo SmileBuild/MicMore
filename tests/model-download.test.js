@@ -87,7 +87,7 @@ test('截断文件、HTML 错误页面与断流都不会标成就绪，并能重
   assert.equal(isFileReady(destination, artifact), false);
 });
 
-test('目录中每个文件都有固定版本、大小和对应的国内海外直链', () => {
+test('目录中每个文件都有固定版本、大小、SHA-256 和对应的国内海外直链', () => {
   const asr = require('../asr/catalog.json');
   const llm = require('../llm/catalog.json');
   const ids = new Set();
@@ -97,7 +97,7 @@ test('目录中每个文件都有固定版本、大小和对应的国内海外�
     assert.equal(model.verifiedAt, '2026-09-23');
     for (const file of model.files || [model.file]) {
       assert.ok(model.artifacts[file].size > 0);
-      if (file.endsWith('.gguf') || file.endsWith('.onnx')) assert.match(model.artifacts[file].sha256, /^[a-f0-9]{64}$/);
+      assert.match(model.artifacts[file].sha256, /^[a-f0-9]{64}$/, model.id + '/' + file);
     }
     const sources = downloadSources(model);
     assert.ok(sources.some(source => source.region === 'china'));
