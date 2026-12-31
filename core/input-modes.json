@@ -1,0 +1,58 @@
+[
+  {
+    "id": "original",
+    "name": "原始转写",
+    "shortName": "原文",
+    "description": "跳过 AI 改写，直接使用语音识别结果",
+    "instruction": ""
+  },
+  {
+    "id": "clean",
+    "name": "清理口语",
+    "shortName": "清理",
+    "description": "去口水词、自我纠正并补全标点",
+    "instruction": "清理口语表达，删除口水词与重复，处理自我纠正并补全标点；保持原句信息量和语气。"
+  },
+  {
+    "id": "concise",
+    "name": "简洁表达",
+    "shortName": "简洁",
+    "description": "保留全部信息点，压缩冗余表达",
+    "instruction": "在完整保留决定、数字、条件和行动项的前提下压缩冗余，使表达直接、简洁。"
+  },
+  {
+    "id": "formal",
+    "name": "正式表达",
+    "shortName": "正式",
+    "description": "专业、克制的书面表达",
+    "instruction": "整理为专业、克制、清晰的书面语；不得添加用户未表达的承诺、判断或结论。"
+  },
+  {
+    "id": "chat",
+    "name": "聊天回复",
+    "shortName": "聊天",
+    "description": "自然简短，适合即时沟通",
+    "instruction": "整理为自然、简短的即时沟通文字；不要擅自添加称呼、表情、寒暄或新的语气。"
+  },
+  {
+    "id": "email",
+    "name": "邮件正文",
+    "shortName": "邮件",
+    "description": "整理段落与邮件语气",
+    "instruction": "整理为结构清晰的邮件正文并合理分段；不要添加未说出的主题、收件人、问候或落款。"
+  },
+  {
+    "id": "developer",
+    "name": "开发者输入",
+    "shortName": "开发",
+    "description": "保留标识符、命令、路径和技术术语",
+    "instruction": "优先保留代码标识符、命令、文件路径、版本号与技术术语的原始写法；只整理自然语言部分，不输出 Markdown 代码围栏。"
+  },
+  {
+    "id": "prompt",
+    "name": "AI 提示词",
+    "shortName": "提示词",
+    "description": "把口语需求整理成给 AI 的清晰指令",
+    "instruction": "把用户口述的需求整理成一段给 AI 助手或编程 Agent 的清晰指令：先写目标，再按需列出背景、具体要求、限制条件和期望的输出，用简短条目表达。只整理用户说过的内容，不补充用户没提到的需求、技术方案或假设；保留代码标识符、命令、路径和数字的原始写法；不输出 Markdown 代码围栏。"
+  }
+]

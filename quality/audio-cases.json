@@ -1,0 +1,42 @@
+[
+  {
+    "id": "zh-short-clean",
+    "language": "zh",
+    "scenario": "安静环境中文短句",
+    "prompt": "明天下午三点开项目评审会。",
+    "fixture": "quality/audio/zh-short-clean.wav",
+    "status": "pending-recording"
+  },
+  {
+    "id": "zh-self-correction",
+    "language": "zh",
+    "scenario": "包含口水词和自我纠正",
+    "prompt": "嗯，会议改到周二，不对，改到周三下午两点。",
+    "fixture": "quality/audio/zh-self-correction.wav",
+    "status": "pending-recording"
+  },
+  {
+    "id": "zh-en-mixed",
+    "language": "zh",
+    "scenario": "中文与英文产品名混输",
+    "prompt": "请用 MicMore 记录今天的 GitHub 会议。",
+    "fixture": "quality/audio/zh-en-mixed.wav",
+    "status": "pending-recording"
+  },
+  {
+    "id": "zh-noisy",
+    "language": "zh",
+    "scenario": "轻度键盘和风扇噪声",
+    "prompt": "这是一段带有背景噪声的语音输入测试。",
+    "fixture": "quality/audio/zh-noisy.wav",
+    "status": "pending-recording"
+  },
+  {
+    "id": "en-short-clean",
+    "language": "en",
+    "scenario": "安静环境英文短句",
+    "prompt": "Please move the product review to Wednesday afternoon.",
+    "fixture": "quality/audio/en-short-clean.wav",
+    "status": "pending-recording"
+  }
+]

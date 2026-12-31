@@ -1,0 +1,47 @@
+name: Verify Windows downloads
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag
+        type: string
+        required: true
+      setup_sha256:
+        description: Expected SHA-256 of the setup executable
+        type: string
+        required: true
+      portable_sha256:
+        description: Expected SHA-256 of the portable executable
+        type: string
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  installer:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    env:
+      NODE_LLAMA_CPP_SKIP_DOWNLOAD: "true"
+      RELEASE_TAG: ${{ inputs.tag }}
+      EXPECTED_SETUP: ${{ inputs.setup_sha256 }}
+      EXPECTED_PORTABLE: ${{ inputs.portable_sha256 }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: node scripts/verify-release.cjs "$env:RELEASE_TAG"
+      - name: Fetch the release into an empty directory
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download "$env:RELEASE_TAG" --repo "$env:GITHUB_REPOSITORY" --dir release --pattern "MicMore-*-x64-*.exe" --pattern SHA256SUMS.txt
+      - run: npm ci
+      - name: Verify both hashes, then install, launch and uninstall
+        run: ./scripts/check-installation.ps1

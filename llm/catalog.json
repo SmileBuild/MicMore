@@ -1,0 +1,195 @@
+[
+  {
+    "id": "qwen3.5-0.8b-q4_k_m",
+    "name": "Qwen3.5 0.8B（2026·Q4_K_M）",
+    "repo": "unsloth/Qwen3.5-0.8B-GGUF",
+    "file": "Qwen3.5-0.8B-Q4_K_M.gguf",
+    "description": "轻量，适合短句整理；复杂编辑建议选择更大模型。 使用纯文本模式。",
+    "recommendedMemoryGB": 8,
+    "chatTemplate": "qwen3.5",
+    "modelscopeRepo": "unsloth/Qwen3.5-0.8B-GGUF",
+    "revision": "6ab461498e2023f6e3c1baea90a8f0fe38ab64d0",
+    "verifiedAt": "2026-09-23",
+    "artifacts": {
+      "Qwen3.5-0.8B-Q4_K_M.gguf": {
+        "size": 532517120,
+        "sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517"
+      }
+    },
+    "approxMB": 533,
+    "license": "Apache-2.0"
+  },
+  {
+    "id": "qwen3.5-2b-q4_k_m",
+    "name": "Qwen3.5 2B（2026·Q4_K_M）",
+    "repo": "unsloth/Qwen3.5-2B-GGUF",
+    "file": "Qwen3.5-2B-Q4_K_M.gguf",
+    "description": "均衡选择，适合日常润色与翻译。 使用纯文本模式。",
+    "recommendedMemoryGB": 12,
+    "chatTemplate": "qwen3.5",
+    "modelscopeRepo": "unsloth/Qwen3.5-2B-GGUF",
+    "revision": "f6d5376be1edb4d416d56da11e5397a961aca8ae",
+    "verifiedAt": "2026-09-23",
+    "artifacts": {
+      "Qwen3.5-2B-Q4_K_M.gguf": {
+        "size": 1280835840,
+        "sha256": "aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223"
+      }
+    },
+    "approxMB": 1281,
+    "license": "Apache-2.0"
+  },
+  {
+    "id": "qwen3.5-4b-q4_k_m",
+    "name": "Qwen3.5 4B（2026·Q4_K_M）",
+    "repo": "unsloth/Qwen3.5-4B-GGUF",
+    "file": "Qwen3.5-4B-Q4_K_M.gguf",
+    "description": "适合较复杂的润色与编辑；CPU 生成速度取决于设备。 使用纯文本模式。",
+    "recommendedMemoryGB": 16,
+    "chatTemplate": "qwen3.5",
+    "modelscopeRepo": "unsloth/Qwen3.5-4B-GGUF",
+    "revision": "e87f176479d0855a907a41277aca2f8ee7a09523",
+    "verifiedAt": "2026-09-23",
+    "artifacts": {
+      "Qwen3.5-4B-Q4_K_M.gguf": {
+        "size": 2740937888,
+        "sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4"
+      }
+    },
+    "approxMB": 2741,
+    "license": "Apache-2.0"
+  },
+  {
+    "id": "qwen3.5-9b-q4_k_m",
+    "name": "Qwen3.5 9B（2026·Q4_K_M）",
+    "repo": "unsloth/Qwen3.5-9B-GGUF",
+    "file": "Qwen3.5-9B-Q4_K_M.gguf",
+    "description": "更大容量，适合高内存设备；纯 CPU 生成可能较慢。 使用纯文本模式。",
+    "recommendedMemoryGB": 24,
+    "chatTemplate": "qwen3.5",
+    "modelscopeRepo": "unsloth/Qwen3.5-9B-GGUF",
+    "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+    "verifiedAt": "2026-09-23",
+    "artifacts": {
+      "Qwen3.5-9B-Q4_K_M.gguf": {
+        "size": 5680522464,
+        "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8"
+      }
+    },
+    "approxMB": 5681,
+    "license": "Apache-2.0"
+  },
+  {
+    "id": "qwen3-4b-instruct-2507-q4_k_m",
+    "name": "Qwen3 4B Instruct 2507（非思考）",
+    "repo": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+    "file": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+    "description": "原生非思考模型，适合直接输出润色结果。",
+    "recommendedMemoryGB": 16,
+    "revision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+    "verifiedAt": "2026-09-23",
+    "artifacts": {
+      "Qwen3-4B-Instruct-2507-Q4_K_M.gguf": {
+        "size": 2497281120,
+        "sha256": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597"
+      }
+    },
+    "approxMB": 2498,
+    "license": "Apache-2.0",
+    "modelscopeRepo": "unsloth/Qwen3-4B-Instruct-2507-GGUF"
+  },
+  {
+    "id": "qwen2.5-3b-instruct-q4_k_m",
+    "name": "Qwen2.5 3B Instruct（Q4_K_M·经典）",
+    "approxMB": 2105,
+    "repo": "Qwen/Qwen2.5-3B-Instruct-GGUF",
+    "file": "qwen2.5-3b-instruct-q4_k_m.gguf",
+    "description": "保留已有设备的模型选择。",
+    "recommendedMemoryGB": 16,
+    "revision": "7dabda4d13d513e3e842b20f0d435c732f172cbe",
+    "verifiedAt": "2026-09-23",
+    "artifacts": {
+      "qwen2.5-3b-instruct-q4_k_m.gguf": {
+        "size": 2104932768,
+        "sha256": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d"
+      }
+    },
+    "license": "Qwen Research License",
+    "modelscopeRepo": "Qwen/Qwen2.5-3B-Instruct-GGUF"
+  },
+  {
+    "id": "qwen2.5-1.5b-instruct-q4_k_m",
+    "name": "Qwen2.5 1.5B Instruct（Q4_K_M·更快）",
+    "approxMB": 1118,
+    "repo": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+    "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "description": "保留已有设备的模型选择。",
+    "recommendedMemoryGB": 8,
+    "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+    "verifiedAt": "2026-09-23",
+    "artifacts": {
+      "qwen2.5-1.5b-instruct-q4_k_m.gguf": {
+        "size": 1117320736,
+        "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+      }
+    },
+    "license": "Apache-2.0",
+    "modelscopeRepo": "Qwen/Qwen2.5-1.5B-Instruct-GGUF"
+  },
+  {
+    "id": "qwen2.5-0.5b-instruct-q4_k_m",
+    "name": "Qwen2.5 0.5B Instruct（Q4_K_M·极速）",
+    "approxMB": 492,
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "description": "保留已有设备的模型选择。",
+    "recommendedMemoryGB": 8,
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "verifiedAt": "2026-09-23",
+    "artifacts": {
+      "qwen2.5-0.5b-instruct-q4_k_m.gguf": {
+        "size": 491400032,
+        "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db"
+      }
+    },
+    "license": "Apache-2.0",
+    "modelscopeRepo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF"
+  },
+  {
+    "id": "qwen3-4b-q4_k_m",
+    "name": "Qwen3 4B（Q4_K_M·更强·自动关思考）",
+    "approxMB": 2498,
+    "repo": "Qwen/Qwen3-4B-GGUF",
+    "file": "Qwen3-4B-Q4_K_M.gguf",
+    "description": "保留已有设备的模型选择。",
+    "recommendedMemoryGB": 16,
+    "revision": "bc640142c66e1fdd12af0bd68f40445458f3869b",
+    "verifiedAt": "2026-09-23",
+    "artifacts": {
+      "Qwen3-4B-Q4_K_M.gguf": {
+        "size": 2497280256,
+        "sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5"
+      }
+    },
+    "license": "Apache-2.0",
+    "modelscopeRepo": "Qwen/Qwen3-4B-GGUF"
+  },
+  {
+    "id": "internlm2_5-1_8b-chat-q4_k_m",
+    "name": "InternLM2.5 1.8B（Q4_K_M·书生·中文）",
+    "approxMB": 1173,
+    "repo": "internlm/internlm2_5-1_8b-chat-gguf",
+    "file": "internlm2_5-1_8b-chat-q4_k_m.gguf",
+    "description": "保留已有设备的模型选择。",
+    "recommendedMemoryGB": 8,
+    "revision": "916410ad25d03d5dee11b451fe2b6e0353913b64",
+    "verifiedAt": "2026-09-23",
+    "artifacts": {
+      "internlm2_5-1_8b-chat-q4_k_m.gguf": {
+        "size": 1172364032,
+        "sha256": "ceb5ea45cddf01b024f6d5d082bcac2d3fffbc62e72fcfa543cfc6f84b805873"
+      }
+    },
+    "license": "Apache-2.0"
+  }
+]

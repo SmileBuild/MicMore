@@ -1,0 +1,238 @@
+[
+  {
+    "id": "sense-voice-small",
+    "name": "SenseVoice Small（多语言·推荐）",
+    "langs": "zh / en / ja / ko / yue",
+    "approxMB": 240,
+    "type": "senseVoice",
+    "repo": "csukuangfj/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17",
+    "files": [
+      "model.int8.onnx",
+      "tokens.txt"
+    ],
+    "description": "多语言日常听写，支持中英日韩粤。",
+    "license": "Tongyi Qianwen License（上游）",
+    "recommendedMemoryGB": 4,
+    "revision": "2365baeacb507f821a0c8120fcee3d484dba7a07",
+    "verifiedAt": "2026-09-23",
+    "artifacts": {
+      "model.int8.onnx": {
+        "size": 239233841,
+        "sha256": "c71f0ce00bec95b07744e116345e33d8cbbe08cef896382cf907bf4b51a2cd51"
+      },
+      "tokens.txt": {
+        "size": 315894,
+        "sha256": "f449eb28dc567533d7fa59be34e2abca8784f771850c78a47fb731a31429a1dc"
+      }
+    }
+  },
+  {
+    "id": "sense-voice-nano",
+    "name": "SenseVoice Nano 导出版（2025-12）",
+    "langs": "zh / en / ja / ko / yue",
+    "approxMB": 265,
+    "type": "senseVoice",
+    "repo": "csukuangfj/sherpa-onnx-sense-voice-funasr-nano-int8-2025-12-17",
+    "files": [
+      "model.int8.onnx",
+      "tokens.txt"
+    ],
+    "description": "Fun-ASR-Nano 的 SenseVoice 编码器导出版；支持中英日韩粤。",
+    "license": "Apache-2.0（上游）",
+    "recommendedMemoryGB": 4,
+    "revision": "ebb95fbda2a034d9a8f3b2d2cba32c104b60bed3",
+    "verifiedAt": "2026-09-23",
+    "artifacts": {
+      "model.int8.onnx": {
+        "size": 263531902,
+        "sha256": "9dc6e72aa8bc6f5966cf2857a0ce3a425b1d72e91500e147d66329f407c017a1"
+      },
+      "tokens.txt": {
+        "size": 939815
+      }
+    }
+  },
+  {
+    "id": "paraformer-zh",
+    "name": "Paraformer 中文（速度快）",
+    "langs": "zh",
+    "approxMB": 228,
+    "type": "paraformer",
+    "repo": "csukuangfj/sherpa-onnx-paraformer-zh-2024-03-09",
+    "files": [
+      "model.int8.onnx",
+      "tokens.txt"
+    ],
+    "description": "中文听写，适合日常短句。",
+    "license": "MIT（上游）",
+    "recommendedMemoryGB": 4,
+    "revision": "906992d326ebf0c5171cde675aa0902be9e5bc6c",
+    "verifiedAt": "2026-09-23",
+    "artifacts": {
+      "model.int8.onnx": {
+        "size": 227330205,
+        "sha256": "90bc03034ae1bef9575f8cc798cd1519c8be8aa9e8b458a033e32017ff4d584c"
+      },
+      "tokens.txt": {
+        "size": 75354
+      }
+    }
+  },
+  {
+    "id": "moonshine-tiny-en",
+    "name": "Moonshine Tiny 英文（超轻量）",
+    "langs": "en",
+    "approxMB": 124,
+    "type": "moonshine",
+    "repo": "csukuangfj/sherpa-onnx-moonshine-tiny-en-int8",
+    "files": [
+      "preprocess.onnx",
+      "encode.int8.onnx",
+      "uncached_decode.int8.onnx",
+      "cached_decode.int8.onnx",
+      "tokens.txt"
+    ],
+    "description": "轻量英文听写。",
+    "license": "MIT（上游）",
+    "recommendedMemoryGB": 4,
+    "revision": "bf2b762c076d8ea61e2af0b3851c9564fb77552e",
+    "verifiedAt": "2026-09-23",
+    "artifacts": {
+      "preprocess.onnx": {
+        "size": 6800738,
+        "sha256": "f33addce61a143460fe753b5ee5b7db255e5140b5b779c065b94f6c83ff0bf4e"
+      },
+      "encode.int8.onnx": {
+        "size": 18249187,
+        "sha256": "8774dfba578de027ec6595c2c654a0836434489bc963a0db124a7f181f571acb"
+      },
+      "uncached_decode.int8.onnx": {
+        "size": 53216096,
+        "sha256": "216737000dd5881a17aa043f6bbd286add33e4c3b0ae257153e2ec15438bdc41"
+      },
+      "cached_decode.int8.onnx": {
+        "size": 45264830,
+        "sha256": "2aff28bba6a03d8dcf5c9feac45462629bae37317442299f28115ad09da773f6"
+      },
+      "tokens.txt": {
+        "size": 436688
+      }
+    }
+  },
+  {
+    "id": "fire-red-asr2-zh-en",
+    "name": "FireRedASR2 AED（2026·中英与方言）",
+    "langs": "zh / en / 中文方言",
+    "type": "fireRedAsr",
+    "repo": "csukuangfj2/sherpa-onnx-fire-red-asr2-zh_en-int8-2026-02-26",
+    "files": [
+      "encoder.int8.onnx",
+      "decoder.int8.onnx",
+      "tokens.txt"
+    ],
+    "description": "适合中英混说及中文方言；比轻量模型更占内存，CPU 识别耗时较长。",
+    "license": "Apache-2.0（上游）",
+    "recommendedMemoryGB": 8,
+    "revision": "374cff185e952c40fcf2f6da972a3b6cf340608d",
+    "verifiedAt": "2026-09-23",
+    "artifacts": {
+      "encoder.int8.onnx": {
+        "size": 817286833,
+        "sha256": "54048d66b6e8f3c80ea7ce95efe794587b0fd81d7271651d0decd3803852ae82"
+      },
+      "decoder.int8.onnx": {
+        "size": 417291928,
+        "sha256": "b840ce7196ae4a14d05ae84bbf56082b6b61ccec5610fda907dddbcea37354ff"
+      },
+      "tokens.txt": {
+        "size": 79172
+      }
+    },
+    "approxMB": 1235
+  },
+  {
+    "id": "omnilingual-1b-v2",
+    "name": "Omnilingual ASR 1B v2（2026 ONNX·多语种）",
+    "langs": "1600+ 语言",
+    "type": "omnilingual",
+    "repo": "csukuangfj2/sherpa-onnx-omnilingual-asr-1600-languages-1B-ctc-v2-int8-2026-02-05",
+    "files": [
+      "model.int8.onnx",
+      "tokens.txt"
+    ],
+    "description": "覆盖广泛语种，自动识别语言；适合多语种转写。",
+    "license": "Apache-2.0（上游）",
+    "recommendedMemoryGB": 8,
+    "revision": "5243e02858d1428b8fbeeb5f7f1cc6fccf4d9433",
+    "verifiedAt": "2026-09-23",
+    "artifacts": {
+      "model.int8.onnx": {
+        "size": 1032239439,
+        "sha256": "8af72da192fc2c8567c328d4f8059bdf47f182a0369077893c295ef39740c637"
+      },
+      "tokens.txt": {
+        "size": 90630
+      }
+    },
+    "approxMB": 1033
+  },
+  {
+    "id": "zipformer-ctc-small-zh",
+    "name": "Zipformer CTC Small（轻量中文）",
+    "langs": "zh",
+    "type": "zipformerCtc",
+    "repo": "csukuangfj/sherpa-onnx-zipformer-ctc-small-zh-int8-2025-07-16",
+    "files": [
+      "model.int8.onnx",
+      "tokens.txt"
+    ],
+    "description": "约 63 MB 的中文识别选择，适合低内存设备。",
+    "license": "Apache-2.0（ModelScope 标注）",
+    "recommendedMemoryGB": 4,
+    "revision": "54edf2b8023f281a86be059807ff985280ccb52c",
+    "verifiedAt": "2026-09-23",
+    "artifacts": {
+      "model.int8.onnx": {
+        "size": 62666860,
+        "sha256": "32e5f17cc9a77d480f8d94bda97b7cc7a40965b6651b35385813f561a74129c8"
+      },
+      "tokens.txt": {
+        "size": 13366,
+        "sha256": "6fed8c6c248516f38e7faa19404b57413e8ce259f1cbc1fa4aebc86eac32fdfd"
+      }
+    },
+    "approxMB": 63,
+    "modelscopeRepo": "csukuangfj/sherpa-onnx-zipformer-ctc-small-zh-int8-2025-07-16"
+  },
+  {
+    "id": "whisper-turbo",
+    "name": "Whisper large-v3-turbo（多语言）",
+    "langs": "99 种语言",
+    "type": "whisper",
+    "repo": "csukuangfj/sherpa-onnx-whisper-turbo",
+    "files": [
+      "turbo-encoder.int8.onnx",
+      "turbo-decoder.int8.onnx",
+      "turbo-tokens.txt"
+    ],
+    "description": "多语言转写；CPU 等待较长，建议用于短段录音。",
+    "license": "MIT（上游）",
+    "recommendedMemoryGB": 8,
+    "revision": "2ca6ff69fc878651b770880507669577ac41c2ff",
+    "verifiedAt": "2026-09-23",
+    "artifacts": {
+      "turbo-encoder.int8.onnx": {
+        "size": 674716297,
+        "sha256": "b02dcdf54f348741e93fe732b67d933c8dcb6735655f710640143081db38878b"
+      },
+      "turbo-decoder.int8.onnx": {
+        "size": 361080764,
+        "sha256": "20accd02388482eb3a46bd615631adfdc85e1eb2c7db9ea3f02a40ffe6b81547"
+      },
+      "turbo-tokens.txt": {
+        "size": 816730
+      }
+    },
+    "approxMB": 1037
+  }
+]

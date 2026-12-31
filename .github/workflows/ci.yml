@@ -1,0 +1,48 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    env:
+      NODE_LLAMA_CPP_SKIP_DOWNLOAD: "true"
+    name: Check (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest]
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - if: runner.os == 'Windows'
+        run: npm run build:native
+      - run: npm run check
+      - if: runner.os == 'Windows'
+        run: npm run test:e2e
+      - if: runner.os == 'Windows'
+        run: npm run test:windows-input
+      - if: runner.os == 'Linux'
+        run: g++ -std=c++20 -Wall -Wextra -DNDEBUG native/windows/engine-test.cpp -o /tmp/micmore-shortcut-engine-test && /tmp/micmore-shortcut-engine-test
+      - name: Install fonts for desktop tests
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y fonts-noto-cjk fonts-liberation
+          fc-cache -f
+      - if: runner.os == 'Linux'
+        run: xvfb-run -a npm run test:e2e

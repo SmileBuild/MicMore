@@ -1,0 +1,48 @@
+name: Windows release candidate
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Version to verify, including the v prefix
+        type: string
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 35
+    env:
+      NODE_LLAMA_CPP_SKIP_DOWNLOAD: "true"
+      CSC_IDENTITY_AUTO_DISCOVERY: "false"
+      RELEASE_TAG: ${{ inputs.tag }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run verify:release -- "$env:RELEASE_TAG"
+      - run: npm run build:native
+      - run: npm run check
+      - run: npm run test:e2e
+      - run: npm run test:windows-input
+      - run: npm run dist
+      - run: npm run test:windows-package
+      - run: npm run checksums
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MicMore-Windows-x64
+          if-no-files-found: error
+          path: |
+            release/MicMore-*-x64-setup.exe
+            release/MicMore-*-x64-portable.exe
+            release/MicMore-*-x64-setup.exe.blockmap
+            release/latest.yml
+            release/SHA256SUMS.txt

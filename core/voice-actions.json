@@ -1,0 +1,64 @@
+[
+  {
+    "id": "dictate",
+    "label": "语音输入",
+    "operation": "dictate",
+    "defaultShortcut": ""
+  },
+  {
+    "id": "translate",
+    "label": "语音翻译",
+    "operation": "translate",
+    "defaultShortcut": "RightAlt+RightShift"
+  },
+  {
+    "id": "edit",
+    "label": "选区语音编辑",
+    "operation": "edit",
+    "defaultShortcut": "RightAlt+Space"
+  },
+  {
+    "id": "ask",
+    "label": "问一下",
+    "operation": "ask",
+    "defaultShortcut": "RightAlt+/",
+    "legacyShortcuts": [
+      "RightAlt+RightControl"
+    ]
+  },
+  {
+    "id": "look",
+    "label": "看屏幕 · 当前窗口",
+    "operation": "ask",
+    "defaultShortcut": "RightAlt+.",
+    "legacyShortcuts": [
+      "RightAlt+W"
+    ]
+  },
+  {
+    "id": "look-region",
+    "label": "看屏幕 · 框选区域",
+    "operation": "ask",
+    "defaultShortcut": "RightAlt+,",
+    "legacyShortcuts": [
+      "RightAlt+R"
+    ]
+  },
+  {
+    "id": "speak",
+    "label": "听一下 · 朗读选中文字",
+    "operation": "speak",
+    "defaultShortcut": "RightAlt+L",
+    "history": false,
+    "legacyShortcuts": [
+      "RightAlt+S"
+    ]
+  },
+  {
+    "id": "memo",
+    "label": "随口记",
+    "operation": "memo",
+    "defaultShortcut": "RightAlt+M",
+    "history": false
+  }
+]
